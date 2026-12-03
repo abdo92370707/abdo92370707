@@ -10,7 +10,7 @@ Who can approve a request when a manager is away? When should an overdue ticket 
 
 [![The GhaylStack workspace](https://raw.githubusercontent.com/GhaylStack/ghaylstack/main/branding/showcase/dash-en.webp)](https://ghaylstack.github.io/?lang=en#story)
 
-**[v1.0.0 · Experimental mobile client](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.0)**　 · 　.NET 11　 · 　React　 · 　PostgreSQL 18.7　 · 　Aspire 17
+**[v1.0.0 · Experimental mobile client](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.0) · [NuGet](https://www.nuget.org/packages/GhaylStack.NET.StarterKit/1.0.0)**　 · 　.NET 11　 · 　React　 · 　PostgreSQL 18.7　 · 　Aspire 17
 
 [Source](https://github.com/GhaylStack/ghaylstack)　 · 　[Quick start](https://ghaylstack.github.io/?lang=en#quick)　 · 　[Documentation](https://ghaylstack.github.io/?lang=en#docs)　 · 　[Discussions](https://github.com/GhaylStack/ghaylstack/discussions)
 

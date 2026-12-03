@@ -10,7 +10,7 @@
 
 [![لوحة المؤسسة في غَيْل](https://raw.githubusercontent.com/GhaylStack/ghaylstack/main/branding/showcase/dash-ar.webp)](https://ghaylstack.github.io/?lang=ar#story)
 
-**[الإصدار 1.0.0 · الهاتف تجريبي](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.0)**　 · 　.NET 11　 · 　React　 · 　PostgreSQL 18.7　 · 　Aspire 17
+**[الإصدار 1.0.0 · الهاتف تجريبي](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.0) · [NuGet](https://www.nuget.org/packages/GhaylStack.NET.StarterKit/1.0.0)**　 · 　.NET 11　 · 　React　 · 　PostgreSQL 18.7　 · 　Aspire 17
 
 [المصدر](https://github.com/GhaylStack/ghaylstack)　 · 　[التشغيل المحلي](https://ghaylstack.github.io/?lang=ar#quick)　 · 　[دليل المطوّر](https://ghaylstack.github.io/?lang=ar#docs)　 · 　[النقاشات](https://github.com/GhaylStack/ghaylstack/discussions)
 
