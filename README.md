@@ -1,6 +1,4 @@
-# Abdulrahman
-
-**Software developer · Oman**
+![Abdulrahman · Software developer · Oman](./profile.svg)
 
 I build tools for teams that work across departments and languages. My main project is [GhaylStack](https://github.com/GhaylStack). I also use the web to preserve stories from Oman.
 
