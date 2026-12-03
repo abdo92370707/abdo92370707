@@ -1,0 +1,21 @@
+![Abdulrahman · عبدالرحمن](oman.jpg)
+
+[English](README.md)　 · 　[غَيْل](https://ghaylstack.github.io/?lang=ar)　 · 　[المتحف الرقمي](https://abdo92370707.github.io/amer-alshuaibi-museum/)
+
+أطوّر **غَيْل** لمساعدة الفرق على بناء تطبيقات المؤسسات بالعربية والإنجليزية. وأهتم بحفظ التراث العُماني رقميًا وإتاحة الشعر والسير للقرّاء.
+
+## غَيْل · تطبيقات المؤسسات
+
+عندما يغيب مدير القسم، من يعتمد الطلب؟ ومتى تُصعّد التذكرة إذا تأخّر الرد؟ يوفّر غَيْل وحدات مفتوحة المصدر لتنظيم الصلاحيات وتفويض الموافقات ومتابعة مهل الخدمة، مع مساحة عمل وهوية بصرية لكل مؤسسة.
+
+[![لوحة المؤسسة في غَيْل](https://raw.githubusercontent.com/GhaylStack/ghaylstack/main/branding/showcase/dash-ar.webp)](https://ghaylstack.github.io/?lang=ar#story)
+
+**معاينة المطوّرين**　 · 　.NET 11　 · 　React　 · 　PostgreSQL 18.7　 · 　Aspire 17
+
+[المصدر](https://github.com/GhaylStack/ghaylstack)　 · 　[التشغيل المحلي](https://ghaylstack.github.io/?lang=ar#quick)　 · 　[دليل المطوّر](https://ghaylstack.github.io/?lang=ar#docs)　 · 　[النقاشات](https://github.com/GhaylStack/ghaylstack/discussions)
+
+## متحف الشيخ عامر بن سليمان الشعيبي
+
+من وادي بني خالد إلى زنجبار، يوثّق المتحف سيرة الشيخ ورحلاته وآثاره العلمية. ويمكن للزائر تتبّع محطات حياته والبحث في ديوان شعره.
+
+[زيارة المتحف](https://abdo92370707.github.io/amer-alshuaibi-museum/)　 · 　[المصدر](https://github.com/abdo92370707/amer-alshuaibi-museum)

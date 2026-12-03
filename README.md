@@ -1,21 +1,21 @@
-![Abdulrahman · Software developer · Oman](./profile.svg)
+![Abdulrahman · عبدالرحمن](oman.jpg)
 
-I build tools for teams that work across departments and languages. My main project is [GhaylStack](https://github.com/GhaylStack). I also use the web to preserve stories from Oman.
+[العربية](README.ar.md)　 · 　[GhaylStack](https://ghaylstack.github.io/?lang=en)　 · 　[Digital museum](https://abdo92370707.github.io/amer-alshuaibi-museum/)
 
-## GhaylStack
+I build **GhaylStack** to help teams develop enterprise software in Arabic and English. I also create digital archives that make Omani history and poetry easier to explore.
 
-A .NET foundation for multilingual business applications. It gives developers a starting point for questions that come up in almost every organization. Who can approve a request? Who takes over when a manager is away? What happens when a ticket is overdue?
+## GhaylStack · Enterprise software
 
-GhaylStack brings organizational permissions, approvals, delegation, and service deadlines together. Its interfaces support **Arabic, English, and Portuguese**, including right-to-left layouts.
+Who can approve a request when a manager is away? When should an overdue ticket be escalated? GhaylStack gives developers open-source modules for permissions, delegated approvals and service deadlines, with a separate workspace and visual identity for each organization.
 
-`C#`  `.NET`  `Aspire`  `PostgreSQL`  `React`  `TypeScript`
+[![The GhaylStack workspace](https://raw.githubusercontent.com/GhaylStack/ghaylstack/main/branding/showcase/dash-en.webp)](https://ghaylstack.github.io/?lang=en#story)
 
-[Explore GhaylStack →](https://github.com/GhaylStack)
+**Developer preview**　 · 　.NET 11　 · 　React　 · 　PostgreSQL 18.7　 · 　Aspire 17
 
-## Other project
+[Source](https://github.com/GhaylStack/ghaylstack)　 · 　[Quick start](https://ghaylstack.github.io/?lang=en#quick)　 · 　[Documentation](https://ghaylstack.github.io/?lang=en#docs)　 · 　[Discussions](https://github.com/GhaylStack/ghaylstack/discussions)
 
-### [Sheikh Amer Al Shuaibi Digital Museum](https://abdo92370707.github.io/amer-alshuaibi-museum/)
+## Sheikh Amer Al Shuaibi Digital Museum
 
-An Arabic digital museum tracing the life of Sheikh Amer Al Shuaibi from Wadi Bani Khalid to Zanzibar. Visitors can follow his travels, explore his scholarship, and search his poetry.
+An Arabic digital museum tracing Sheikh Amer’s life from Wadi Bani Khalid to Zanzibar. Visitors can follow his travels, explore his scholarship and search his poetry.
 
-[Visit the museum](https://abdo92370707.github.io/amer-alshuaibi-museum/) · [View source](https://github.com/abdo92370707/amer-alshuaibi-museum)
+[Visit the museum](https://abdo92370707.github.io/amer-alshuaibi-museum/)　 · 　[Source](https://github.com/abdo92370707/amer-alshuaibi-museum)
