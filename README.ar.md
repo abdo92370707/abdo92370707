@@ -14,6 +14,8 @@
 
 [المصدر](https://github.com/GhaylStack/ghaylstack)　 · 　[التشغيل المحلي](https://ghaylstack.github.io/?lang=ar#quick)　 · 　[دليل المطوّر](https://ghaylstack.github.io/?lang=ar#docs)　 · 　[النقاشات](https://github.com/GhaylStack/ghaylstack/discussions)
 
+اختُبرت نسخة سابقة من تطبيق Android على محاكي x86_64. وفي فحوصات الإصدار، نجحت اختبارات الهاتف الـ١٣، وعمل خادم Expo، ونجح تصدير حزم Android وiOS. بقي التحقق على أجهزة فعلية ومحاكي iOS.
+
 ## متحف الشيخ عامر بن سليمان الشعيبي
 
 من وادي بني خالد إلى زنجبار، يوثّق المتحف سيرة الشيخ ورحلاته وآثاره العلمية. ويمكن للزائر تتبّع محطات حياته والبحث في ديوان شعره.

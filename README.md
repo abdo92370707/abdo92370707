@@ -14,6 +14,8 @@ Who can approve a request when a manager is away? When should an overdue ticket 
 
 [Source](https://github.com/GhaylStack/ghaylstack)　 · 　[Quick start](https://ghaylstack.github.io/?lang=en#quick)　 · 　[Documentation](https://ghaylstack.github.io/?lang=en#docs)　 · 　[Discussions](https://github.com/GhaylStack/ghaylstack/discussions)
 
+An earlier Android APK was tested on an x86_64 emulator. The release checks passed 13 mobile tests, started Expo and exported Android and iOS bundles. Physical devices and the iOS simulator remain unverified.
+
 ## Sheikh Amer Al Shuaibi Digital Museum
 
 An Arabic digital museum tracing Sheikh Amer’s life from Wadi Bani Khalid to Zanzibar. Visitors can follow his travels, explore his scholarship and search his poetry.
