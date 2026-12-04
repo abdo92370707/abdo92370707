@@ -4,7 +4,9 @@
 
 I build **GhaylStack** to help teams develop enterprise software in Arabic and English. I also create digital archives that make Omani history and poetry easier to explore.
 
-## GhaylStack · Enterprise software
+## GhaylStack
+
+**OPEN SOURCE · BUILT FOR ENTERPRISE**
 
 Who can approve a request when a manager is away? When should an overdue ticket be escalated? GhaylStack gives developers open-source modules for permissions, delegated approvals and service deadlines, with a separate workspace and visual identity for each organization.
 
