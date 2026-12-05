@@ -12,17 +12,18 @@
 
 [![لوحة المؤسسة في غَيْل](https://raw.githubusercontent.com/GhaylStack/ghaylstack/main/branding/showcase/dash-ar.webp)](https://ghaylstack.github.io/?lang=ar#story)
 
-**[الإصدار 1.0.1 · الهاتف تجريبي](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.1) · [NuGet](https://www.nuget.org/packages/GhaylStack.NET.StarterKit/1.0.1)**　 · 　.NET 11　 · 　React　 · 　PostgreSQL 18.7　 · 　Aspire 17
+**[الإصدار 1.0.2 · الهاتف تجريبي](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2) · [حزم الإصدار](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2)**　 · 　.NET 11　 · 　React　 · 　PostgreSQL 18.7　 · 　Aspire 17
 
 [المصدر](https://github.com/GhaylStack/ghaylstack)　 · 　[التشغيل المحلي](https://ghaylstack.github.io/?lang=ar#quick)　 · 　[دليل المطوّر](https://ghaylstack.github.io/?lang=ar#docs)　 · 　[النقاشات](https://github.com/GhaylStack/ghaylstack/discussions)
 
 
 اختُبرت نسخة سابقة من تطبيق Android على محاكي x86_64. وفي فحوصات الإصدار، نجحت اختبارات الهاتف الـ١٣، وعمل خادم Expo، ونجح تصدير حزم Android وiOS. بقي التحقق على أجهزة فعلية ومحاكي iOS.
 
-### [أنشئ مشروعك بأمر g](https://www.nuget.org/packages/GhaylStack.CLI/1.0.0)
+### [أنشئ مشروعك بأمر g — بعد تنزيل الحزمتين](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2)
 
 ```sh
-dotnet tool install --global GhaylStack.CLI
+dotnet new install ./GhaylStack.NET.StarterKit.1.0.2.nupkg
+dotnet tool install --global GhaylStack.CLI --version 1.0.2 --add-source .
 g new MyCompany
 ```
 
@@ -30,7 +31,7 @@ g new MyCompany
 
 ### آخر تحديثات غَيْل
 
-الإصدار المستقر المنشور هو **1.0.1**. يجري تجهيز **1.0.2** ضمن [طلب التعديل الجاري](https://github.com/GhaylStack/ghaylstack/pull/7)، لإضافة تشغيل Windows بأمر واحد وخيار نشر HTTPS باستخدام Caddy. راجع [التشغيل السريع](https://ghaylstack.github.io/docs/ar/quickstart/) و[دليل النشر](https://ghaylstack.github.io/docs/ar/deployment/). لن تُعرض روابط التنزيل الجديدة قبل نشر الحزمة فعليًا.
+الإصدار الحالي على GitHub هو **1.0.2**، لإضافة تشغيل Windows بأمر واحد وخيار نشر HTTPS باستخدام Caddy. راجع [التشغيل السريع](https://ghaylstack.github.io/docs/ar/quickstart/) و[دليل النشر](https://ghaylstack.github.io/docs/ar/deployment/). تتوفر الحزم من صفحة GitHub Release؛ يتحقق توفرها على NuGet بشكل منفصل.
 
 ## متحف الشيخ عامر بن سليمان الشعيبي
 
