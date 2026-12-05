@@ -28,6 +28,10 @@ g new MyCompany
 
 [Download both packages and install from files](https://ghaylstack.github.io/downloads/)
 
+### Latest project status
+
+GhaylStack **v1.0.1 is the published stable release**. A v1.0.2 update is [under review](https://github.com/GhaylStack/ghaylstack/pull/7), bringing Windows one-command startup and an optional Caddy HTTPS deployment. Follow the [Windows quick start](https://ghaylstack.github.io/docs/en/quickstart/) and [production guide](https://ghaylstack.github.io/docs/en/deployment/). New package downloads will appear only after publication.
+
 ## Sheikh Amer Al Shuaibi Digital Museum
 
 An Arabic digital museum tracing Sheikh Amer’s life from Wadi Bani Khalid to Zanzibar. Visitors can follow his travels, explore his scholarship and search his poetry.
