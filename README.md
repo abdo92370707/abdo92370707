@@ -19,19 +19,20 @@ Who can approve a request when a manager is away? When should an overdue ticket 
 
 An earlier Android APK was tested on an x86_64 emulator. The release checks passed 13 mobile tests, started Expo and exported Android and iOS bundles. Physical devices and the iOS simulator remain unverified.
 
-### [Create a project with g — from downloaded packages](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2)
+### [Create a project with g — install from NuGet.org](https://www.nuget.org/packages/GhaylStack.CLI/1.0.2)
 
-```sh
-dotnet new install ./GhaylStack.NET.StarterKit.1.0.2.nupkg
-dotnet tool install --global GhaylStack.CLI --version 1.0.2 --add-source .
+```powershell
+dotnet tool install --global GhaylStack.CLI --version 1.0.2
 g new MyCompany
+cd MyCompany
+.\run-local.cmd
 ```
 
-[Download both packages and install from files](https://ghaylstack.github.io/downloads/)
+[NuGet CLI](https://www.nuget.org/packages/GhaylStack.CLI/1.0.2) · [StarterKit](https://www.nuget.org/packages/GhaylStack.NET.StarterKit/1.0.2) · [Offline package downloads](https://ghaylstack.github.io/downloads/)
 
 ### Latest project status
 
-GhaylStack **v1.0.2 is the current GitHub release**, bringing Windows one-command startup and an optional Caddy HTTPS deployment. Follow the [Windows quick start](https://ghaylstack.github.io/docs/en/quickstart/) and [production guide](https://ghaylstack.github.io/docs/en/deployment/). Download the `.nupkg` packages from the GitHub release; verify NuGet availability separately.
+GhaylStack **v1.0.2 is available on GitHub Releases and NuGet.org**. The [verified OIDC publishing workflow](https://github.com/GhaylStack/ghaylstack/actions/runs/47535901964) confirmed both public package versions. Windows offers one-command local startup and optional production HTTPS via Caddy. Follow the [Windows quick start](https://ghaylstack.github.io/docs/en/quickstart/) or [production guide](https://ghaylstack.github.io/docs/en/deployment/).
 
 ## Sheikh Amer Al Shuaibi Digital Museum
 
