@@ -12,17 +12,18 @@ Who can approve a request when a manager is away? When should an overdue ticket 
 
 [![The GhaylStack workspace](https://raw.githubusercontent.com/GhaylStack/ghaylstack/main/branding/showcase/dash-en.webp)](https://ghaylstack.github.io/?lang=en#story)
 
-**[v1.0.1 · Experimental mobile client](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.1) · [NuGet](https://www.nuget.org/packages/GhaylStack.NET.StarterKit/1.0.1)**　 · 　.NET 11　 · 　React　 · 　PostgreSQL 18.7　 · 　Aspire 17
+**[v1.0.2 · Experimental mobile client](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2) · [NuGet](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2)**　 · 　.NET 11　 · 　React　 · 　PostgreSQL 18.7　 · 　Aspire 17
 
 [Source](https://github.com/GhaylStack/ghaylstack)　 · 　[Quick start](https://ghaylstack.github.io/?lang=en#quick)　 · 　[Documentation](https://ghaylstack.github.io/?lang=en#docs)　 · 　[Discussions](https://github.com/GhaylStack/ghaylstack/discussions)
 
 
 An earlier Android APK was tested on an x86_64 emulator. The release checks passed 13 mobile tests, started Expo and exported Android and iOS bundles. Physical devices and the iOS simulator remain unverified.
 
-### [Create a project with g](https://www.nuget.org/packages/GhaylStack.CLI/1.0.0)
+### [Create a project with g — from downloaded packages](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2)
 
 ```sh
-dotnet tool install --global GhaylStack.CLI
+dotnet new install ./GhaylStack.NET.StarterKit.1.0.2.nupkg
+dotnet tool install --global GhaylStack.CLI --version 1.0.2 --add-source .
 g new MyCompany
 ```
 
@@ -30,7 +31,7 @@ g new MyCompany
 
 ### Latest project status
 
-GhaylStack **v1.0.1 is the published stable release**. A v1.0.2 update is [under review](https://github.com/GhaylStack/ghaylstack/pull/7), bringing Windows one-command startup and an optional Caddy HTTPS deployment. Follow the [Windows quick start](https://ghaylstack.github.io/docs/en/quickstart/) and [production guide](https://ghaylstack.github.io/docs/en/deployment/). New package downloads will appear only after publication.
+GhaylStack **v1.0.2 is the current GitHub release**, bringing Windows one-command startup and an optional Caddy HTTPS deployment. Follow the [Windows quick start](https://ghaylstack.github.io/docs/en/quickstart/) and [production guide](https://ghaylstack.github.io/docs/en/deployment/). Download the `.nupkg` packages from the GitHub release; verify NuGet availability separately.
 
 ## Sheikh Amer Al Shuaibi Digital Museum
 
