@@ -19,19 +19,20 @@
 
 اختُبرت نسخة سابقة من تطبيق Android على محاكي x86_64. وفي فحوصات الإصدار، نجحت اختبارات الهاتف الـ١٣، وعمل خادم Expo، ونجح تصدير حزم Android وiOS. بقي التحقق على أجهزة فعلية ومحاكي iOS.
 
-### [أنشئ مشروعك بأمر g — بعد تنزيل الحزمتين](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2)
+### [أنشئ مشروعك بأمر g — ثبّت من NuGet](https://www.nuget.org/packages/GhaylStack.CLI/1.0.2)
 
-```sh
-dotnet new install ./GhaylStack.NET.StarterKit.1.0.2.nupkg
-dotnet tool install --global GhaylStack.CLI --version 1.0.2 --add-source .
+```powershell
+dotnet tool install --global GhaylStack.CLI --version 1.0.2
 g new MyCompany
+cd MyCompany
+.\run-local.cmd
 ```
 
-[تنزيل الأداة والقالب وتثبيتهما من الملفات](https://ghaylstack.github.io/downloads/)
+[أداة غَيْل في NuGet](https://www.nuget.org/packages/GhaylStack.CLI/1.0.2) · [قالب المشاريع](https://www.nuget.org/packages/GhaylStack.NET.StarterKit/1.0.2) · [التنزيل اليدوي](https://ghaylstack.github.io/downloads/)
 
 ### آخر تحديثات غَيْل
 
-الإصدار الحالي على GitHub هو **1.0.2**، لإضافة تشغيل Windows بأمر واحد وخيار نشر HTTPS باستخدام Caddy. راجع [التشغيل السريع](https://ghaylstack.github.io/docs/ar/quickstart/) و[دليل النشر](https://ghaylstack.github.io/docs/ar/deployment/). تتوفر الحزم من صفحة GitHub Release؛ يتحقق توفرها على NuGet بشكل منفصل.
+يتوفر الإصدار المستقر **1.0.2** على GitHub Releases وNuGet.org، وقد أكد [مسار النشر الآمن](https://github.com/GhaylStack/ghaylstack/actions/runs/47535901964) ظهور الحزمتين في الفهرس العام. يمكن تشغيل غَيْل على Windows بأمر واحد، أو نشره على نطاق حقيقي عبر Caddy مع HTTPS. راجع [التشغيل السريع](https://ghaylstack.github.io/docs/ar/quickstart/) و[دليل النشر](https://ghaylstack.github.io/docs/ar/deployment/).
 
 ## متحف الشيخ عامر بن سليمان الشعيبي
 
