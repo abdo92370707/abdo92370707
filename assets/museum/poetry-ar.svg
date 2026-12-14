@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="204" viewBox="0 0 360 204" fill="none" role="img" aria-labelledby="title">
+<title id="title">الديوان</title>
+<defs>
+  <radialGradient id="sky" cx=".5" cy=".27" r=".86">
+    <stop stop-color="#5d4557"/><stop offset="1" stop-color="#0b1829"/>
+  </radialGradient>
+  <pattern id="weave" width="26" height="26" patternUnits="userSpaceOnUse">
+    <path d="M13 1l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" stroke="#efc0b5" opacity=".1"/>
+  </pattern>
+</defs>
+<rect x="1" y="1" width="358" height="202" rx="19" fill="url(#sky)" stroke="#efc0b5" stroke-opacity=".55"/>
+<rect x="2" y="2" width="356" height="136" rx="18" fill="url(#weave)"/>
+<g stroke="#efc0b5" stroke-width="3">
+  <path d="M24 138h312M25 32v-9h9m292 0h9v9" opacity=".52" stroke-width="2"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M96 51q45-11 84 11 40-22 84-11v74q-47-12-84 3-38-15-84-3z" fill="#282437"/>
+    <path d="M105 39q47-7 75 16 30-23 75-16v72q-46-8-75 13-30-21-75-13z" fill="#493046"/>
+    <path d="M180 56v67M119 58q21-2 44 7m-44 8q21-2 44 7m-44 8q21-2 35 4M196 98q21-9 43-6" stroke-width="2.6"/>
+    <path d="M195 84q13-54 63-66-6 25-20 37l-13 2 6 4q-13 15-36 23z" fill="#76495a" stroke="#ffdd9d"/>
+    <path d="M190 92l53-60" stroke="#ffdd9d"/>
+    <path d="M157 112v17l-7-5-6 3v-18" fill="#ffdd9d" stroke="none"/>
+  </g>
+</g>
+<text x="335" y="181" direction="rtl" font-family="Arial,Tahoma,sans-serif" font-size="33" font-weight="bold" fill="#fff4df">الديوان</text>
+<path transform="translate(360 0) scale(-1 1)" d="M301 172l22-21m-20 0h20v20" stroke="#efc0b5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

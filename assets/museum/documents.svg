@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="204" viewBox="0 0 360 204" fill="none" role="img" aria-labelledby="title">
+<title id="title">Documents</title>
+<defs>
+  <radialGradient id="sky" cx=".5" cy=".27" r=".86">
+    <stop stop-color="#634a32"/><stop offset="1" stop-color="#0b1829"/>
+  </radialGradient>
+  <pattern id="weave" width="26" height="26" patternUnits="userSpaceOnUse">
+    <path d="M13 1l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" stroke="#f2c990" opacity=".1"/>
+  </pattern>
+</defs>
+<rect x="1" y="1" width="358" height="202" rx="19" fill="url(#sky)" stroke="#f2c990" stroke-opacity=".55"/>
+<rect x="2" y="2" width="356" height="136" rx="18" fill="url(#weave)"/>
+<g stroke="#f2c990" stroke-width="3">
+  <path d="M24 138h312M25 32v-9h9m292 0h9v9" opacity=".52" stroke-width="2"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <rect x="122" y="24" width="101" height="93" rx="5" transform="rotate(-10 172 72)" fill="#493745"/>
+    <rect x="137" y="27" width="103" height="96" rx="4" transform="rotate(7 188 75)" fill="#64473d"/>
+    <path d="M129 35h100v90h-100z" fill="#392c32"/>
+    <path d="M136 42h86v76h-86z" stroke-width="1.4"/>
+    <path d="M168 56h23M150 72h56M150 83h46M150 94h34" stroke-width="3"/>
+    <path d="M210 109l-7 21 13-6 7 10 6-24" fill="#aa5542" stroke="#ffb087" stroke-width="1.8"/>
+    <circle cx="219" cy="97" r="20" fill="#873e36" stroke="#ffb087"/>
+    <path d="M219 84l4 6 8 1-4 7 1 8-9-3-9 3 1-8-4-7 8-1z" fill="#fcd497" stroke="none"/>
+  </g>
+</g>
+<text x="24" y="181" direction="ltr" font-family="Arial,Tahoma,sans-serif" font-size="33" font-weight="bold" fill="#fff4df">Documents</text>
+<path transform="translate(0)" d="M301 172l22-21m-20 0h20v20" stroke="#f2c990" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
